@@ -1,11 +1,10 @@
-# Claude Code Free on DSHBox / Android Tablet
+# Claude Code Free in Terminal
 
-Run Claude Code in a Debian terminal on an Android tablet (DSHBox) using free OpenRouter models. No credit card, no Anthropic subscription.
+Run Claude Code in a terminal using free OpenRouter models. No credit card, no Anthropic subscription.
 
 > Honest note: this is the real Claude Code CLI, but the model behind it is a free third-party model routed through OpenRouter (`openrouter/free`), not Anthropic Claude. Free models have rate limits and lower quality than paid Claude.
 
 ## Tested setup
-- Redmi Pad Pro, DSHBox terminal
 - Debian 13 (trixie), aarch64
 - Node v24.19.0, npm 11.17.0
 - Claude Code 2.1.358
